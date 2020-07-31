@@ -14,5 +14,5 @@
 
 # About modifying this software
 
-* Modify this element in each drop-down list in the default strings module  
+* Modify elements in each drop-down list in the default strings module  
 * Identify the conversion constants for new categories/units that is newly implemented to the system
